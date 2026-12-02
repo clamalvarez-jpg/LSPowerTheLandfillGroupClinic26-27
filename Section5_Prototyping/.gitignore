@@ -1,0 +1,10 @@
+# Client data (LS Power / The Landfill Group): commit only with liaison approval
+data/*.db
+data/*.csv
+
+# Python / Jupyter / OS
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+anaconda_projects/
+.DS_Store

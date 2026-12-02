@@ -1,0 +1,3 @@
+model,target,lambda (alpha),MAE,RMSE,R2
+Ridge,gas flow (scfm),376.939,396.16,643.73,0.226
+LASSO,gas flow (scfm),0.027,402.04,643.1,0.228

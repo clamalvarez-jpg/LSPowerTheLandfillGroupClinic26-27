@@ -1,0 +1,5 @@
+,n_pairs,MAE,RMSE,bias,R2,coverage_90
+A: GCAR + raw equation,1768.0,4.061,8.037,0.859,0.644,0.757
+B: Lasso + GCAR predictors,1768.0,5.06,8.913,1.623,0.562,0.444
+C: Ridge + GCAR predictors,1768.0,5.035,8.918,1.483,0.562,0.462
+Naive: last-6-month median,1757.0,3.405,6.877,0.014,0.739,

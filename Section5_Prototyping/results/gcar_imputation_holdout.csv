@@ -1,0 +1,5 @@
+column,wells,held_out,MAE_gcar_single_draw,MAE_gcar_median_of_30,MAE_linear_interp,MAE_well_median,cov90_gcar,sd_truth,sd_gcar,sd_linear,KS_gcar_vs_truth,KS_linear_vs_truth
+ch4,20,395,5.959,4.631,4.395,7.452,0.808,20.029,20.915,19.781,0.038,0.038
+adj_flow_scfm,20,259,10.43,7.598,7.457,12.339,0.776,32.165,31.771,32.44,0.054,0.058
+adj_diff_press_h2o,20,263,0.299,0.198,0.217,0.333,0.844,1.095,1.09,0.893,0.049,0.122
+sys_pressure_h2o,20,263,5.244,3.99,2.944,6.386,0.772,16.386,11.807,14.445,0.057,0.068

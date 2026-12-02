@@ -1,0 +1,4 @@
+method,lambda (alpha),MAE,RMSE,R2,units
+Single predictor: well's historical median methane flow,,4.945,8.717,0.55,scfm CH4
+"Ridge (19 inputs, GCAR-imputed data)",650.968,4.571,7.185,0.695,scfm CH4
+"LASSO (19 inputs, GCAR-imputed data)",0.137,4.515,7.175,0.695,scfm CH4
